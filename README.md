@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good morning, I'm GarrettSanchez199 🧩
 
-<!--
-**GarrettSanchez199/GarrettSanchez199** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect. Code and coffee.
 
-Here are some ideas to get you started:
+**What do you do outside of code?**
+Loves tabletop RPGs and manga. Usually outside when the weather cooperates.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a software architect. Less talk, more commits. Based in Athens, Greece.
+
+**What do you work with?**
+`Julia` · `Elixir` · `TypeScript & Node.js` · `JavaScript & Node.js` · `Python, Go & Rust`.
+
+**What are you interested in?**
+Mostly automation, self-hosting and developer tooling.
